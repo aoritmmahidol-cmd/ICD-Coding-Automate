@@ -1,0 +1,24 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# IDE & OS clutter
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Runtime & test outputs (rebuilt automatically)
+sample_data/runtime_artifacts/
+sample_data/emr_exports/
+sample_data/coding_test.json
+sample_data/validation_test.json
+
+# Large (>50 MB) or duplicate knowledge PDFs (pre-built JSON indexes in knowledge_base/*.json are tracked)
+knowledge_base/*.pdf
+skills/
+.agents/skills/icd-process-and-code/resources/*.pdf

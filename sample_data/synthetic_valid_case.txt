@@ -1,0 +1,13 @@
+Outpatient Summary Sheet: Case 1
+HN: 67-010482
+ชื่อ-นามสกุล: นายสมชาย วงศ์สุวรรณ
+ชาย อายุ 55 ปี
+Principal Diagnosis
+Colonic polyp (screening for intestinal neoplasm)
+Comorbidity
+Complications
+Other Diagnosis
+Essential hypertension
+Procedure
+Colonoscopy
+Polypectomy

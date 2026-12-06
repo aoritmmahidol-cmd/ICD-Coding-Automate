@@ -1,0 +1,10 @@
+streamlit>=1.57.0
+pymupdf>=1.24.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+requests>=2.31.0
+pytest>=8.0.0
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.1
+pydantic>=2.7.0
+python-multipart>=0.0.9
