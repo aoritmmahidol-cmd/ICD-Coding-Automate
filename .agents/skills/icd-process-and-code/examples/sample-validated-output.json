@@ -1,0 +1,168 @@
+{
+  "workflow_step": "receive_and_validate_data",
+  "next_step": "analyze_diagnosis_and_identify_principal_diagnosis",
+  "processed_at": "2026-11-28T14:10:00+07:00",
+  "summary": {
+    "total_cases": 5,
+    "passed": 4,
+    "passed_with_warnings": 0,
+    "failed": 1
+  },
+  "validated_cases": [
+    {
+      "case_id": "Case 1",
+      "source_page": 1,
+      "hn": "67-010482",
+      "patient": {
+        "full_name": "นายสมชาย วงศ์สุวรรณ",
+        "gender": "ชาย",
+        "age_years": 55
+      },
+      "clinical_data": {
+        "principal_diagnosis": "Colonic polyp (screening for intestinal neoplasm)",
+        "comorbidity": [],
+        "complications": [],
+        "other_diagnosis": [],
+        "procedure": [
+          "Colonoscopy",
+          "Polypectomy"
+        ]
+      },
+      "workflow_context": {
+        "source_type": "emr_summary",
+        "iteration": 1,
+        "coder_additional_conditions": null
+      },
+      "validation": {
+        "status": "PASS",
+        "handoff_ready": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "case_id": "Case 6",
+      "source_page": 3,
+      "hn": "67-038764",
+      "patient": {
+        "full_name": "นายประเสริฐ บุญมี",
+        "gender": "ชาย",
+        "age_years": 58
+      },
+      "clinical_data": {
+        "principal_diagnosis": "Chronic cough due to ACE inhibitor",
+        "comorbidity": [],
+        "complications": [],
+        "other_diagnosis": [
+          "Essential hypertension",
+          "Adverse effect of ACE inhibitor"
+        ],
+        "procedure": []
+      },
+      "workflow_context": {
+        "source_type": "emr_summary",
+        "iteration": 1,
+        "coder_additional_conditions": null
+      },
+      "validation": {
+        "status": "PASS",
+        "handoff_ready": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "case_id": "Case 9",
+      "source_page": 5,
+      "hn": "67-053177",
+      "patient": {
+        "full_name": "นางสาวกัญญา มณีรัตน์",
+        "gender": "หญิง",
+        "age_years": 30
+      },
+      "clinical_data": {
+        "principal_diagnosis": "Patellofemoral syndrome",
+        "comorbidity": [],
+        "complications": [],
+        "other_diagnosis": [],
+        "procedure": []
+      },
+      "workflow_context": {
+        "source_type": "emr_summary",
+        "iteration": 1,
+        "coder_additional_conditions": null
+      },
+      "validation": {
+        "status": "PASS",
+        "handoff_ready": true,
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "case_id": "Case 10",
+      "source_page": 5,
+      "hn": "67-058941",
+      "patient": {
+        "full_name": "นายกิตติพงษ์ แสงดาว",
+        "gender": "ชาย",
+        "age_years": 25
+      },
+      "clinical_data": {
+        "principal_diagnosis": "Open wound of right leg",
+        "comorbidity": [],
+        "complications": [],
+        "other_diagnosis": [
+          "Bitten by dog on street during leisure activity (External cause)"
+        ],
+        "procedure": [
+          "Wound debridement and suture of right leg"
+        ]
+      },
+      "workflow_context": {
+        "source_type": "emr_summary",
+        "iteration": 1,
+        "coder_additional_conditions": null
+      },
+      "validation": {
+        "status": "PASS",
+        "handoff_ready": true,
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ],
+  "rejected_cases": [
+    {
+      "case_id": "Case_Incomplete_Example",
+      "source_page": null,
+      "hn": "",
+      "patient": {
+        "full_name": "ตัวอย่าง เคสข้อมูลไม่ครบ",
+        "gender": "หญิง",
+        "age_years": 40
+      },
+      "clinical_data": {
+        "principal_diagnosis": null,
+        "comorbidity": [],
+        "complications": [],
+        "other_diagnosis": [],
+        "procedure": []
+      },
+      "workflow_context": {
+        "source_type": "emr_summary",
+        "iteration": 1,
+        "coder_additional_conditions": null
+      },
+      "validation": {
+        "status": "FAIL",
+        "handoff_ready": false,
+        "errors": [
+          "MISSING_REQUIRED_FIELD: HN",
+          "MISSING_REQUIRED_FIELD: Principal Diagnosis"
+        ],
+        "warnings": []
+      }
+    }
+  ]
+}
